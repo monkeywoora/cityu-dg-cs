@@ -30,3 +30,27 @@
 - 降低采样率和降低位深，分别可能在画面里留下什么痕迹？
 - 一张有细小文字的截图和一张照片，分别更适合用哪种图像格式？为什么？
 - 如果两次编码的文件大小相近，怎样判断哪个结果对人眼更好？
+
+## 2026/27 A 学期课件和习题索引
+
+已选课的同学可以在 Canvas 打开 CS5185，按下表的目录和文件名查找原件。
+
+| Canvas 目录 | 主题 | 讲义及配套资料 |
+| --- | --- | --- |
+| Week1 | 多媒体系统、计算机图形和动画 | `Week1.pdf` |
+| Week2 | 图像表示 | `CS5185_Image_Representation.pdf`、`CS5185_Image_Representation_Questions.pptx`、`CS5185_Image_Representation_Answers.pdf` |
+| Week3 | 采样、量化和服务质量 | `Sampling_and_QoS.pdf`、`CS5185_Quantization_tutorial.pdf`、`CS5185_Quantization_Tutorial_Answers.pdf` |
+| Week4 | 视频压缩基础 | `VC_basic.pdf`、`VC_basic_Tutorial_Questions.pdf`、`VC_basic_Tutorial_Answers.pdf` |
+| Week5 | 图像压缩 | `Image_Compression.pdf`、`JPEG_PNG_Tutorial_questions.pdf`、`JPEG_PNG_Tutorial_answers.pdf` |
+| Week6 | 视频和音频压缩、期中复习 | `CS5185_Week6_Video_Compression.pdf`、`Video_Compression_Tutorial_Questions.pdf`、`CS5185_Midterm_Review.pdf` |
+| Week8 | 音频压缩与深度生成模型 | `Audio_Compression_and_Deep_Generative_Models.pdf` |
+| Week9 | 图像质量评价、视频编码实验 | `CS5185_IQA.pdf`、`FFmpeg_x264_Interactive_Lab_EN.ipynb` |
+| Week10 | 三维生成、多视图合成与视频压缩实验 | `CS5185_3DGS_Compression.pdf`、`02_LLM_API_Video_Compression_EN.ipynb` |
+| Week11 | 具身智能与世界模型 | `CS5185_Embodied_Intelligence_and_World_Models.pdf` |
+| Week12 | 课程复习 | `CS5185_Revision.pdf` |
+| Group Project | 视频编码项目说明与实现附录 | `CS5185_Project_Description.pdf`、`CS5185_Implementation_Appendix.pdf` |
+
+## 公开资料
+
+- [CS5185 官方课程大纲（2024/25 版）](https://www.cityu.edu.hk/catalogue/pg/202425/course/CS5185.pdf) 可用于查看课程目标和基本主题。
+- [CS4185/5185 往届公开项目示例（2009/10）](https://www.cs.cityu.edu.hk/~howard/Teaching/CS4185-5185-2010-SemA/index.html) 收录了 JPEG 编解码在内的项目示例。
